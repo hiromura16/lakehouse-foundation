@@ -62,6 +62,15 @@
       "automerge": false
     },
     {
+      "description": "Only propose Notebook releases compatible with Spark's Python 3.10",
+      "matchManagers": ["pip-compile"],
+      "matchFileNames": ["infra/poc/requirements-notebooks.txt"],
+      "constraints": {
+        "python": "3.10"
+      },
+      "constraintsFiltering": "strict"
+    },
+    {
       "description": "Update both S3 SDK pins together because they share botocore",
       "matchManagers": ["pip-compile"],
       "matchFileNames": ["infra/lakehouse/requirements.txt"],
