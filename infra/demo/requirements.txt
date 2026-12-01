@@ -2,6 +2,6 @@
 streamlit==1.67.0
 pymssql==2.4.6
 fastapi==0.165.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 httpx==0.29.0
 trino==0.340.0
